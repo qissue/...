@@ -1,4 +1,12 @@
-const message = `I don’t even know if you’ll ever read this.\nBut if you do… I just want you to know, I still think about you sometimes.\n\nWe both tried. We both cared. But the universe just never gave us enough space to become “us.”\n\nI just wonder… if we had met at a different point in life, would the ending have been different?\n\nAnyway, I hope you're doing okay, even though we’re not in each other’s lives anymore.`;
+const message = `assalamualaikum nyell..i hope you read this even though I know you won't reply to me .
+
+maybe one day, i'll get used to not having you around. maybe one day, it won't hurt as much as it does now. but no matter how much time passes, i'll never forget you or the memories we made together. every little moment, every laugh, every conversation, and every memory we shared will always mean something to me. thank you because you choose to stay with me at my lowest .though you left me without a words.
+
+i genuinely appreciate every single moment i got to spend with you. thank you for being a part of my life, even if it was only for a little while.
+
+i'll always wish you the best, and if life ever brings us back to each other, i hope it'll be at a time when we can finally make things right.
+
+until then, take care of yourself. you will always have a special place in my heart. i love you .happy birthday .`;
 
 function showLetter() {
   document.getElementById("introText").style.opacity = 0;
